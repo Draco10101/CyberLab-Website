@@ -1,0 +1,8 @@
+{
+  "name": "Rocks Computers & Draco Cyber Lab",
+  "description": "Dual-site web portal featuring the Rocks Computers IT solutions profile and the Draco Cyber Lab GitHub repository hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
